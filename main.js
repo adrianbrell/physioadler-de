@@ -1,7 +1,15 @@
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const menu=$('.nav .menu'),drawer=$('#drawer');
-if(menu)menu.addEventListener('click',()=>{const o=drawer.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+const setMenu=o=>{drawer.classList.toggle('open',o);document.documentElement.classList.toggle('menue-auf',o);menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Menü schließen':'Menü öffnen')};
+const sub=$('.hat-unter'),pfeil=$('.pfeil');const setSub=o=>{sub.classList.toggle('auf',o);pfeil.setAttribute('aria-expanded',o)};
+if(menu){menu.addEventListener('click',()=>setMenu(!drawer.classList.contains('open')));
+ drawer.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+ matchMedia('(min-width:1000px)').addEventListener('change',()=>setMenu(false))}
+if(pfeil){pfeil.addEventListener('click',()=>setSub(!sub.classList.contains('auf')));
+ document.addEventListener('click',e=>{if(!sub.contains(e.target))setSub(false)});
+ sub.addEventListener('focusout',e=>{if(e.relatedTarget&&!sub.contains(e.relatedTarget))setSub(false)})}
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(menu&&drawer.classList.contains('open')){setMenu(false);menu.focus()}else if(sub&&sub.classList.contains('auf')){setSub(false);pfeil.focus()}});
 const bar=$('#mbar'),heroCta=$('.top .cta');let on=false;
 if(bar&&heroCta&&'IntersectionObserver' in window){const barIO=new IntersectionObserver(es=>{const v=!es[0].isIntersecting&&es[0].boundingClientRect.top<0;if(v!==on){on=v;bar.classList.toggle('on',v)}});barIO.observe(heroCta)}
 const form=$('#rueckruf');
