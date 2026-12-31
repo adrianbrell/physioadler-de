@@ -50,20 +50,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .nav .menu{background:none;border:0;color:#fff;width:44px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer;padding:0}
 .nav .menu i{display:block;width:22px;height:2px;border-radius:2px;background:currentColor;transition:transform .2s,opacity .2s}
 .nav .menu[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav .menu[aria-expanded=true] i:nth-child(2){opacity:0}.nav .menu[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.drawer{display:none;position:absolute;left:0;right:0;top:100%;height:calc(100vh - 68px);height:calc(100dvh - 68px);overflow-y:auto;overscroll-behavior:contain;background:var(--mainD);padding:14px 22px calc(24px + env(safe-area-inset-bottom))}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;height:calc(100vh - 68px);height:calc(100dvh - 68px);overflow-y:auto;overscroll-behavior:contain;background:var(--mainD);padding:8px 22px calc(96px + env(safe-area-inset-bottom))}
 .drawer.open{display:block}
 .drawer a{color:#fff}
-.gruppe{margin:6px 0 4px;font-size:15px;font-weight:600;color:#A9D5DE}
-.d-t a{display:flex;align-items:center;gap:14px;padding:6px 0;font-size:19px;font-weight:600}
-.drawer .alle-t{display:block;padding:10px 0 14px 58px;font-weight:600;color:var(--gold)}
-.d-s{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.d-s a{display:block;padding:10px 0;font-size:17px;font-weight:600;border-top:1px solid rgba(255,255,255,.16)}
+.d-s>li{border-bottom:1px solid rgba(255,255,255,.16)}
+.d-s>li>a,.d-auf{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:58px;padding:0;background:none;border:0;color:#fff;font:600 21px/1.2 "Source Sans 3",sans-serif;text-align:left;cursor:pointer}
+.d-auf:after{content:"";width:9px;height:9px;margin-right:6px;border:solid var(--gold);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s}.d-auf[aria-expanded=true]:after{transform:translateY(3px) rotate(225deg)}
+.d-t{padding-bottom:12px}.d-t a{display:flex;align-items:center;gap:14px;padding:5px 0;font-size:18px;font-weight:600}
+.drawer .alle-t{padding:10px 0 4px 58px;color:var(--gold)}
 .drawer [aria-current]{color:var(--gold)}
-.drawer .btn{display:flex;margin-top:18px;color:var(--dark)}
-.d-r{margin:16px 0 0;display:flex;gap:22px;justify-content:center;font-size:15px;opacity:.85}
+.d-r{margin:20px 0 0;display:flex;gap:22px;font-size:15px;opacity:.8}
 html.menue-auf{overflow:hidden}
+html.menue-auf .mbar{display:flex;z-index:40;transform:none}
 @media(min-width:1000px){.haupt{display:flex}.nav .menu,.drawer{display:none!important}}
 @media(min-width:900px){.nav .call span{display:inline}.nav .logo img{height:44px}}
-@media(max-width:360px){.d-s{column-gap:12px}.d-s a{font-size:16px}}
 /* Kopf */
 .top{background:var(--main);color:#fff;position:relative;padding:40px 0 0;text-align:center}
 .top:before{content:"";position:absolute;inset:0;background:url(img/feder.webp) center/cover;opacity:.3;mix-blend-mode:multiply;pointer-events:none}
@@ -330,3 +330,11 @@ footer .logo{height:40px;width:auto;margin-bottom:16px}
 .lagen h3{font-size:19px;line-height:1.25;margin:0 0 5px}.lagen p{margin:0;font-size:16px;line-height:1.5;opacity:.9}.lagen a{text-underline-offset:3px}
 @media(min-width:800px){.lagen{grid-template-columns:1fr 1fr;gap:16px}.lagen li{grid-template-columns:96px 1fr;gap:20px;padding:22px}.lagen img{width:96px;height:96px}}
 .loesung{text-wrap:balance;margin:26px 0 0;font-size:clamp(22px,2.6vw,28px);line-height:1.25;font-weight:600}.loesung+.cta{margin-top:14px}
+/* Team */
+h2 .eb{display:block;letter-spacing:0;line-height:1.4}.kopfbild h2 .eb{margin-bottom:6px}
+.leute{list-style:none;padding:0;margin:22px auto 0;max-width:900px;display:grid;grid-template-columns:1fr 1fr;gap:20px 14px}
+@media(min-width:800px){.leute{grid-template-columns:repeat(4,1fr);gap:20px}}
+.foto{position:relative;aspect-ratio:1/1.08;border-radius:var(--fe);overflow:hidden;background:linear-gradient(#fff,var(--t2));margin-bottom:10px}
+.foto svg{position:absolute;left:50%;bottom:0;height:84%;transform:translateX(-50%);fill:#9CCAD5}.foto img{width:100%;height:100%;object-fit:cover}
+.foto span{position:absolute;left:8px;bottom:8px;background:#FFE58A;color:#5A4300;font-size:14px;font-weight:600;line-height:1;padding:5px 8px;border-radius:5px}
+.leute h3{font-size:19px}.leute p{margin:2px 0 0;font-size:16px;line-height:1.35;opacity:.82}

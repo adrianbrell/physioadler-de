@@ -3,6 +3,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const menu=$('.nav .menu'),drawer=$('#drawer');
 const setMenu=o=>{drawer.classList.toggle('open',o);document.documentElement.classList.toggle('menue-auf',o);menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Menü schließen':'Menü öffnen')};
 const sub=$('.hat-unter'),pfeil=$('.pfeil');const setSub=o=>{sub.classList.toggle('auf',o);pfeil.setAttribute('aria-expanded',o)};
+const dAuf=$('.d-auf'),dT=$('#d-t');if(dAuf)dAuf.addEventListener('click',()=>{dT.hidden=!dT.hidden;dAuf.setAttribute('aria-expanded',!dT.hidden)});
 if(menu){menu.addEventListener('click',()=>setMenu(!drawer.classList.contains('open')));
  drawer.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
  matchMedia('(min-width:1000px)').addEventListener('change',()=>setMenu(false))}
