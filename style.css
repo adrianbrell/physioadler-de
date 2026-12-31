@@ -270,13 +270,12 @@ footer .logo{height:40px;width:auto;margin-bottom:16px}
 .bm-core{fill:var(--gold);stroke:#fff;stroke-width:2.5}
 .bm-ring{fill:none;stroke:var(--gold);stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center}
 .bm-dot text{font:700 12px "Source Sans 3",sans-serif;fill:var(--dark);text-anchor:middle;pointer-events:none}
-.bm-dot{transform-box:fill-box}
 .bm-scan{opacity:0}
 .bodymap.scan .bm-scan{animation:bmScan 2.6s cubic-bezier(.4,0,.2,1) forwards}
 @keyframes bmScan{0%{opacity:1;transform:translateY(0)}92%{opacity:1}100%{opacity:0;transform:translateY(470px)}}
 .bodymap.pre .bm-dot{opacity:.25}
 .bodymap.scan .bm-dot{animation:bmDot .5s ease-out forwards;animation-delay:var(--t)}
-@keyframes bmDot{0%{opacity:.25}60%{opacity:1;transform:scale(1.25)}100%{opacity:1;transform:none}}
+@keyframes bmDot{0%{opacity:.25}100%{opacity:1}}
 .bm-dot.on .bm-ring{animation:bmRing 1.2s ease-out infinite}
 @keyframes bmRing{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(2.2)}}
 .bm-list{list-style:none;padding:0;margin:0;display:grid;gap:4px}
@@ -300,7 +299,7 @@ footer .logo{height:40px;width:auto;margin-bottom:16px}
  .bm-fig{grid-column:1;grid-row:1;width:150px;max-width:none;margin:0}
  .bm-lead{grid-column:2;grid-row:1;margin:0;font-size:18px;line-height:1.5}
  .bm-list,.bm-tabs{grid-column:1/-1}
- .bm-core,.bm-dot text{transform-box:fill-box;transform-origin:center;transform:scale(1.35)}
+ .bm-core,.bm-ring{r:15px}.bm-dot text{font-size:16px}
  .bm-list{position:relative;display:block;max-width:440px;width:100%;margin:0 auto;padding:0;touch-action:pan-y}
  .bm-list li{position:absolute;left:0;right:0;top:0;background:#fff;border-radius:16px;padding:18px 18px 20px;align-items:start;cursor:pointer;
   box-shadow:0 10px 26px rgba(30,42,46,.12);border:1px solid #DCECEF;transform-origin:50% 100%;
