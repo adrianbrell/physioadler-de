@@ -125,6 +125,12 @@ a.row:hover h3{text-decoration:underline;text-decoration-color:var(--gold);text-
 .rating img,.wer img{flex:none;object-fit:contain}
 .wer img{width:18px;height:18px}
 .alle{margin:22px 0 0}
+.mehr{margin-top:16px}.mehr summary{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 6px;cursor:pointer;list-style:none;font-weight:600;color:var(--main)}
+.mehr summary::-webkit-details-marker{display:none}
+.mehr summary:after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.mehr[open] summary:after{transform:translateY(2px) rotate(225deg)}
+.mehr .zu,.mehr[open] .auf{display:none}.mehr[open] .zu{display:inline}
+.mehr .stimmen{margin-top:10px}
 /* Praxis */
 .split{display:grid;gap:36px;margin-top:28px;align-items:center}
 .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}

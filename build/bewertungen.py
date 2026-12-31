@@ -34,13 +34,21 @@ def badge(pre):
             f'<a class="echt" href="{pre}impressum/index.html#bewertungen">Echtheit wird nicht geprüft</a></div>')
 
 
-def liste(pre):
-    li = ''.join(
+def karten(stimmen, pre):
+    return '<ul class="stimmen">' + ''.join(
         f'<li>{sterne(s["sterne"])}<blockquote><p>{e(s["text"])}</p></blockquote>'
         f'<div class="wer"><b>{e(s["name"])}</b><a href="{e(link(s))}" rel="noopener">'
         f'<img src="{pre}img/google-g.png" alt="" width="16" height="16" loading="lazy">Auf Google lesen</a></div></li>'
-        for s in D['stimmen'])
-    return f'<ul class="stimmen">{li}</ul>{badge(pre)}<p class="alle"><a class="btn ghost" href="{e(D["profil"])}" rel="noopener">Alle {D["anzahl"]} Bewertungen auf Google</a></p>'
+        for s in stimmen) + '</ul>'
+
+
+def liste(pre):
+    """Die ersten Bewertungen sofort, der Rest samt Google-Link zum Ausklappen."""
+    n = D['sofort_sichtbar']
+    return (f'{karten(D["stimmen"][:n], pre)}{badge(pre)}'
+            f'<details class="mehr"><summary><span class="auf">Mehr Bewertungen</span><span class="zu">Weniger anzeigen</span></summary>'
+            f'{karten(D["stimmen"][n:], pre)}'
+            f'<p class="alle"><a class="btn ghost" href="{e(D["profil"])}" rel="noopener">Alle {D["anzahl"]} Bewertungen auf Google</a></p></details>')
 
 
 def main():

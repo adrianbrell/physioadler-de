@@ -3,19 +3,8 @@
   "sterne": "4,9",
   "anzahl": 61,
   "stand": "31.12.2026",
+  "sofort_sichtbar": 3,
   "stimmen": [
-    {
-      "name": "Jürgen Dase",
-      "sterne": 5,
-      "id": "ChZDSUhNMG9nS0VJQ0FnSUNVcDZMTlhREAE",
-      "text": "Sehr freundlich und kompetent. Stellt sich auf den Patienten ein und versucht die Ursachen der Problematik zu erkennen. Setzt sich mit dem Problem des Patienten auseinander und informiert diesbezüglich sehr genau. Ich kann die Praxis mit gutem Gewissen weiterempfehlen! DANKE!"
-    },
-    {
-      "name": "Alf",
-      "sterne": 5,
-      "id": "ChdDSUhNMG9nS0VJQ0FnSURNXzdEYjNRRRAB",
-      "text": "Ich kann mich der Beurteilung von Herrn Dase nur anschließen, seine Aussage trifft haargenau zu. Ich war schon bei vielen Physiotherapeuten und habe mich bei keinem so gut aufgehoben gefühlt. Kann Herrn Adler mit bestem Gewissen weiterempfehlen."
-    },
     {
       "name": "Hans Ott",
       "sterne": 5,
@@ -33,6 +22,18 @@
       "sterne": 5,
       "id": "ChdDSUhNMG9nS0VJQ0FnSUNzM1lDNG9RRRAB",
       "text": "Bin sehr zufrieden. Kann ich nur weiterempfehlen, sehr freundlich und hilfsbereit. Einer von wenigen der wirklich was von seiner Arbeit versteht."
+    },
+    {
+      "name": "Jürgen Dase",
+      "sterne": 5,
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNVcDZMTlhREAE",
+      "text": "Sehr freundlich und kompetent. Stellt sich auf den Patienten ein und versucht die Ursachen der Problematik zu erkennen. Setzt sich mit dem Problem des Patienten auseinander und informiert diesbezüglich sehr genau. Ich kann die Praxis mit gutem Gewissen weiterempfehlen! DANKE!"
+    },
+    {
+      "name": "Alf",
+      "sterne": 5,
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURNXzdEYjNRRRAB",
+      "text": "Ich kann mich der Beurteilung von Herrn Dase nur anschließen, seine Aussage trifft haargenau zu. Ich war schon bei vielen Physiotherapeuten und habe mich bei keinem so gut aufgehoben gefühlt. Kann Herrn Adler mit bestem Gewissen weiterempfehlen."
     },
     {
       "name": "Hasan Kaymaz",
