@@ -47,3 +47,19 @@ if(bm){
  }
 }
 })();
+
+/* Team-Galerie */
+(function(){
+var g=document.querySelector('[data-galerie]');if(!g)return;
+var F=[].slice.call(g.querySelectorAll('.g-foto')),K=[].slice.call(g.querySelectorAll('.g-klein button')),X=[].slice.call(g.querySelectorAll('.g-text')),n=0,x0=null;
+function zeig(i,fokus){n=(i+K.length)%K.length;
+ [F,X].forEach(function(L){L.forEach(function(e,k){e.classList.toggle('an',k===n)})});
+ K.forEach(function(k,j){k.setAttribute('aria-selected',j===n);k.tabIndex=j===n?0:-1});if(fokus)K[n].focus()}
+function hoehe(){X.forEach(function(x){x.style.minHeight='';x.style.display='block'});var h=Math.max.apply(null,X.map(function(x){return x.offsetHeight}));X.forEach(function(x){x.style.display='';x.style.minHeight=h+'px'})}
+g.classList.add('js');X.forEach(function(x,i){x.setAttribute('role','tabpanel');x.setAttribute('aria-labelledby','g-k'+i)});
+K.forEach(function(k,i){k.addEventListener('click',function(){zeig(i)})});
+g.querySelector('.g-klein').addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();zeig(n+1,true)}if(e.key==='ArrowLeft'){e.preventDefault();zeig(n-1,true)}});
+var b=g.querySelector('.g-gross');b.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+b.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>40)zeig(d<0?n+1:n-1)},{passive:true});
+zeig(0);hoehe();addEventListener('resize',hoehe);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(hoehe);
+})();
