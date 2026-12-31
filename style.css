@@ -297,9 +297,12 @@ footer .logo{height:40px;width:auto;margin-bottom:16px}
 @media(max-width:360px){.bm-tabs{gap:5px}.bm-tabs button{width:40px;height:40px}}
 @media(prefers-reduced-motion:reduce){.bodymap .bm-dot,.bodymap.pre .bm-dot{opacity:1}.bodymap.pre .bm-nerve path{stroke-dashoffset:0}.bm-scan{display:none}.bm-dot.on .bm-ring{opacity:.9;transform:scale(1.5)}}
 /* Beschwerden */
-.ind{list-style:none;padding:0;margin:24px auto 0;max-width:760px;display:grid;gap:10px;text-align:left}
 @media(min-width:700px){.ind{grid-template-columns:1fr 1fr;column-gap:32px}}
-.ind li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.2)}
-.ind li:before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px 0;background:var(--gold)}
 .steps.hell .num{color:var(--goldtxt)}
 .dark .legal a{color:#fff}.faq a[href^="tel:"]{white-space:nowrap}
+/* Beschwerden: vier Situationen */
+.lagen{list-style:none;padding:0;margin:24px auto 0;max-width:940px;display:grid;gap:12px;text-align:left}
+.lagen li{display:grid;grid-template-columns:72px 1fr;gap:16px;align-items:start;background:var(--mainD);border-radius:var(--fe);padding:16px}
+.lagen img{width:72px;height:72px}
+.lagen h3{font-size:19px;line-height:1.25;margin:0 0 5px}.lagen p{margin:0;font-size:16px;line-height:1.5;opacity:.9}.lagen a{text-underline-offset:3px}
+@media(min-width:800px){.lagen{grid-template-columns:1fr 1fr;gap:16px}.lagen li{grid-template-columns:96px 1fr;gap:20px;padding:22px}.lagen img{width:96px;height:96px}}
