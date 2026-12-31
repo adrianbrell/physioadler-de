@@ -19,7 +19,7 @@ if(bm){
  var bmL=bm.querySelector('.bm-list'),blis=[].slice.call(bmL.children),bdots=[].slice.call(bm.querySelectorAll('.bm-dot')),mob=matchMedia('(max-width: 899px)'),bcur=null,N=blis.length,OFF=6;
  var bmT=document.createElement('div');bmT.className='bm-tabs';bmT.setAttribute('aria-label','Befund-Schritte');
  blis.forEach(function(l){var b=document.createElement('button');b.type='button';b.textContent=l.dataset.n;b.setAttribute('aria-label','Schritt '+l.dataset.n);b.addEventListener('click',function(){act(l.dataset.n)});bmT.appendChild(b)});
- bm.appendChild(bmT);
+ bm.insertBefore(bmT,bmL);
  function layout(){blis.forEach(function(l){l.style.minHeight=''});if(!mob.matches){bmL.style.height='';return}var h=0;blis.forEach(function(l){h=Math.max(h,l.offsetHeight)});blis.forEach(function(l){l.style.minHeight=h+'px'});bmL.style.height=(h+2*OFF+4)+'px'}
  function act(n){bcur=n;var ai=-1;blis.forEach(function(l,i){if(l.dataset.n===n)ai=i});
   blis.forEach(function(l,i){var on=i===ai;l.classList.toggle('on',on);
