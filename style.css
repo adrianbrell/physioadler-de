@@ -296,4 +296,4 @@ footer .logo{height:40px;width:auto;margin-bottom:16px}
 .ind li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.2)}
 .ind li:before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px 0;background:var(--gold)}
 .steps.hell .num{color:var(--goldtxt)}
-.dark .legal a{color:#fff}
+.dark .legal a{color:#fff}.faq a[href^="tel:"]{white-space:nowrap}

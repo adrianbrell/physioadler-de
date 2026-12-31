@@ -1,0 +1,5 @@
+# Suchmaschinen und KI-Suchen dürfen alles lesen
+User-agent: *
+Allow: /
+
+Sitemap: https://physioadler.de/sitemap.xml
