@@ -4,6 +4,7 @@
 Person ändern oder ergänzen: build/team.json bearbeiten, Foto als img/team-vorname.webp ablegen
 und bei "foto" eintragen (z. B. "team-eduard.webp"). Ein "?" erscheint gelb als "folgt". Dann:
     python3 build/team.py
+Bewusst minimal: Name, Rolle, ein Schwerpunkt. Ausbildung und Fortbildungen gehören auf die Seite Über uns (/praxis/).
 Nur echte Fotos mit schriftlicher Einwilligung. Qualifikationen nur, wenn sie belegt sind.
 """
 import html, json, os, re
@@ -29,8 +30,9 @@ def foto(i, p, gross):
 gross = ''.join(f'<div class="g-foto{"" if i else " an"}">{foto(i, p, True)}</div>' for i, p in enumerate(T))
 klein = ''.join(f'<button type="button" role="tab" id="g-k{i}" aria-controls="g-t{i}" aria-selected="{"false" if i else "true"}" aria-label="{e(name(i, p))}">{foto(i, p, False)}</button>' for i, p in enumerate(T))
 texte = ''.join(
-    f'<div class="g-text{"" if i else " an"}" id="g-t{i}"><h3>{offen(p["name"], "Name folgt")}</h3><p>{e(p["rolle"])}</p><dl>'
-    + ''.join(f'<div><dt>{e(a)}</dt><dd>{offen(b)}</dd></div>' for a, b in p['punkte']) + '</dl></div>' for i, p in enumerate(T))
+    f'<div class="g-text{"" if i else " an"}" id="g-t{i}"><h3>{offen(p["name"], "Name folgt")}</h3>'
+    f'<p>{e(p["rolle"])}<br>{"<b>Schwerpunkt:</b> " + offen(p["kann"])}</p></div>' for i, p in enumerate(T))
+assert all(len(p['kann']) <= 40 for p in T), 'Schwerpunkt bitte kurz halten, höchstens 40 Zeichen'
 neu = f'<div class="galerie" data-galerie><div class="g-gross">{gross}</div><div class="g-klein" role="tablist" aria-label="Team">{klein}</div>{texte}</div>'
 
 pfad = os.path.join(ROOT, 'index.html')

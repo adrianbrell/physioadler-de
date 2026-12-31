@@ -1,6 +1,6 @@
 [
-  {"name": "Eduard Adler", "rolle": "Physiotherapeut und Inhaber", "foto": "", "punkte": [["Schwerpunkt", "Kiefergelenk (CMD), seit über 15 Jahren"], ["Ausbildung", "?"], ["Fortbildungen", "?"]]},
-  {"name": "?", "rolle": "Physiotherapie", "foto": "", "punkte": [["Schwerpunkt", "?"], ["Ausbildung", "?"]]},
-  {"name": "?", "rolle": "Physiotherapie", "foto": "", "punkte": [["Schwerpunkt", "?"], ["Ausbildung", "?"]]},
-  {"name": "?", "rolle": "Physiotherapie", "foto": "", "punkte": [["Schwerpunkt", "?"], ["Ausbildung", "?"]]}
+  {"name": "Eduard Adler", "rolle": "Physiotherapeut und Inhaber", "kann": "Kiefergelenk (CMD)", "foto": ""},
+  {"name": "?", "rolle": "Physiotherapie", "kann": "?", "foto": ""},
+  {"name": "?", "rolle": "Physiotherapie", "kann": "?", "foto": ""},
+  {"name": "?", "rolle": "Physiotherapie", "kann": "?", "foto": ""}
 ]
