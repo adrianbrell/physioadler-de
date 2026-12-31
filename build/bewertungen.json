@@ -1,0 +1,44 @@
+{
+  "profil": "https://www.google.com/maps?cid=13773140123286628915",
+  "sterne": "4,9",
+  "anzahl": 61,
+  "stand": "31.12.2026",
+  "stimmen": [
+    {
+      "name": "Jürgen Dase",
+      "sterne": 5,
+      "id": "ChZDSUhNMG9nS0VJQ0FnSUNVcDZMTlhREAE",
+      "text": "Sehr freundlich und kompetent. Stellt sich auf den Patienten ein und versucht die Ursachen der Problematik zu erkennen. Setzt sich mit dem Problem des Patienten auseinander und informiert diesbezüglich sehr genau. Ich kann die Praxis mit gutem Gewissen weiterempfehlen! DANKE!"
+    },
+    {
+      "name": "Alf",
+      "sterne": 5,
+      "id": "ChdDSUhNMG9nS0VJQ0FnSURNXzdEYjNRRRAB",
+      "text": "Ich kann mich der Beurteilung von Herrn Dase nur anschließen, seine Aussage trifft haargenau zu. Ich war schon bei vielen Physiotherapeuten und habe mich bei keinem so gut aufgehoben gefühlt. Kann Herrn Adler mit bestem Gewissen weiterempfehlen."
+    },
+    {
+      "name": "Hans Ott",
+      "sterne": 5,
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUN3ei1PWXlnRRAB",
+      "text": "Terminlich flexibel. Kompetent. Sehr freundlich. Geht auf spezifische Situation des Patienten ein. Geschmackvoll und dezent eingerichtete Praxis."
+    },
+    {
+      "name": "Ilona Szybalski",
+      "sterne": 5,
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWeFEwTlRhRmQ0TWtadFVuVnJabE14TUdaNlNWRRAB",
+      "text": "War heute das erste mal da. Sind alle sehr nett. Ging super auf mein Problem ein."
+    },
+    {
+      "name": "Eric Bach",
+      "sterne": 5,
+      "id": "ChdDSUhNMG9nS0VJQ0FnSUNzM1lDNG9RRRAB",
+      "text": "Bin sehr zufrieden. Kann ich nur weiterempfehlen, sehr freundlich und hilfsbereit. Einer von wenigen der wirklich was von seiner Arbeit versteht."
+    },
+    {
+      "name": "Hasan Kaymaz",
+      "sterne": 5,
+      "id": "ChZDSUhNMG9nS0VJQ0FnSURtMTh1YUVREAE",
+      "text": "Eine fachkundige und freundliche praxis.Sehr Empfehlenswert."
+    }
+  ]
+}
